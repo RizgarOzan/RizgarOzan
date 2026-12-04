@@ -7,7 +7,7 @@ Final year at Hacettepe University, graduating June 2027 · software intern at B
 **167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
 <!-- summary:end -->
 
-`C#` `Unity` `C++20` `WebAssembly` `Python` `FastAPI` `Docker` `local LLMs / RAG`
+`C#` `Unity` `C++20` `WebAssembly` `Python` `Go` `FastAPI` `Postgres` `Docker` `local LLMs / RAG`
 
 [rizgarozan.github.io](https://rizgarozan.github.io) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [itch.io](https://rizgarozan.itch.io)
 
@@ -25,6 +25,8 @@ Final year at Hacettepe University, graduating June 2027 · software intern at B
 | [Lockstep Tactics](https://github.com/RizgarOzan/lockstep-tactics) | C++20 lockstep tactics game | 1000/1000 matches bit-identical · [play](https://rizgarozan.github.io/lockstep-tactics/) |
 | [Match3 Lab](https://github.com/RizgarOzan/match3-lab) | match-3 core, Unity tools, bot sim | greedy bot wins 50–100% vs random 3–70%, 7 levels, 1000 games each |
 | [TMP Glyph Audit](https://github.com/RizgarOzan/tmp-glyph-audit) | finds TextMeshPro text your fonts can't draw | 33 core tests |
+| [Notification service](https://github.com/RizgarOzan/insider-notification) | Go service: SMS, email and push over HTTP, queued in Postgres, retries, per-channel rate limits, idempotency | 1000 messages sent in 10.5 s at the 100/s limit; all 1000 still sent with 20% provider failures |
+| [playcal](https://github.com/RizgarOzan/playcal) | edit-settle-verify loop for AI agents working in Unity and Godot, flaky-vs-real playtests | [on PyPI](https://pypi.org/project/playcal/) · 7 releases |
 
 <p><img src="assets/chip-2.svg" width="880" alt="Last mission"></p>
 
