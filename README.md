@@ -14,10 +14,10 @@ Final-year student at Hacettepe University (graduating June 2027) · Software En
 ### Featured work
 
 <p align="center">
-  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="420" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.5% alert compression, live Chaos & Time-Travel demo"></a>
-  <a href="https://github.com/RizgarOzan/insider-notification"><img src="assets/card-notif.svg" width="420" alt="Notification Service: Go + Postgres SKIP LOCKED, 0 lost messages under 20% 503s and SIGKILL"></a><br>
-  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="420" alt="Turkish RAG Eval: nDCG@10 0.78 vs 0.50, MTEB task"></a>
-  <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="420" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
+  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.5% alert compression, live Chaos & Time-Travel demo"></a>
+  <a href="https://github.com/RizgarOzan/insider-notification"><img src="assets/card-notif.svg" width="400" alt="Notification Service: Go + Postgres SKIP LOCKED, 0 lost messages under 20% 503s and SIGKILL"></a><br>
+  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.78 vs 0.50, MTEB task"></a>
+  <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
 
 Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# rules core + bot simulator, [WebGL demo](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# font auditor on [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop & MCP server on [PyPI](https://pypi.org/project/playcal/)).
