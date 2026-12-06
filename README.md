@@ -1,17 +1,20 @@
-<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in colored letter-art."></p>
+<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in animated colored ASCII."></p>
 
-**Systems, AI & game programmer — I build measurable backend services, evaluation harnesses, and deterministic engines.**<br>
-Final-year student at Hacettepe University (graduating June 2027) · Software Engineering Intern at **Barko Elektronik** (Jul–Aug 2026) · open to backend, AI systems, and game/tools roles in Turkey & Europe.
+**Software Engineer — backend systems, AI evaluation harnesses, and deterministic engines.**<br>
+Final-year B.Sc. student at Hacettepe University (June 2027) · Former Software Engineering Intern at **Barko Elektronik** · Ankara, Turkey.<br>
+[Portfolio](https://rizgarozan.github.io) · [CV (PDF)](https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [Email](mailto:rizgarozan7@gmail.com)
 
 <!-- summary:start -->
 **167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
 <!-- summary:end -->
 
-`C# / .NET 10` `Go` `C++20` `Python` `PostgreSQL` `Docker` `Prometheus` `Unity` `WebAssembly` `RAG / Eval`
+| Area | Stack | Measured proof |
+|---|---|---|
+| **Backend & Distributed** | `C# / .NET 10` `Go` `PostgreSQL` `Docker` `Prometheus` | 0 lost SMS under SIGKILL & 20% 503s · 99.5% NOC alert compression across 30 scenarios |
+| **AI & Retrieval** | `Python` `BM25 / Hybrid RAG` `Local LLMs` `Open WebUI + LDAP` | Turkish retrieval task merged into [MTEB](https://github.com/embeddings-benchmark/mteb/pull/5615) · 7 local models benchmarked in production |
+| **Engines & Tooling** | `C++20` `C# / Unity` `WebAssembly` `WebRTC` | 1,000/1,000 bit-identical hashes across 3 compilers · packages live on OpenUPM & PyPI |
 
-[rizgarozan.github.io](https://rizgarozan.github.io) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [itch.io](https://rizgarozan.itch.io)
-
-### Featured work
+### Selected work
 
 <p align="center">
   <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.5% alert compression, live Chaos & Time-Travel demo"></a>
@@ -20,17 +23,28 @@ Final-year student at Hacettepe University (graduating June 2027) · Software En
   <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
 
-Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# rules core + bot simulator, [WebGL demo](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# font auditor on [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop & MCP server on [PyPI](https://pypi.org/project/playcal/)).
+Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# rules core + 14k-game bot simulator, [WebGL demo](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# font CI auditor on [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop & MCP server on [PyPI](https://pypi.org/project/playcal/)).
 
 ### Experience
 
-**Barko Elektronik** · Software Engineering Intern (Jul–Aug 2026, Ankara): deployed a local LLM stack (7 benchmarked models) behind Open WebUI + LDAP, built containerized FastAPI/Docker services feeding Oracle data into live Power BI dashboards, and unified internal apps behind Active Directory RBAC.
+**Software Engineering Intern · Barko Elektronik** *(Jul–Aug 2026, Ankara — 2-person intern team)*
+- Benchmarked 7 open-weight local LLMs on company hardware and deployed a company-wide assistant behind **Open WebUI + LDAP** for CV triage and internal record-inconsistency checks.
+- Built containerised **FastAPI + Docker** data services pulling from **Oracle** into live **Power BI** dashboards, replacing manual reporting workflows.
+- Unified internal department web apps into one portal integrated with **Active Directory** and role-based access control.
+
+### Technical writing
+
+- [**It worked on MSVC**](https://rizgarozan.github.io/yazilar/msvc-unordered-map.html) — how an `unordered_map` bug broke 0 matches on MSVC, 881 on gcc and 860 on WebAssembly, plus compiler-flag float drift.
+- [**The model that beat BM25 in Turkish**](https://rizgarozan.github.io/yazilar/turkce-bm25.html) — comparing 5-char prefix-stemmed BM25, multilingual MiniLM, and Turkish retrieval models on a 58-question hand-labelled set.
 
 ---
 
-### Duel: Soundwave vs Shockwave
+<details>
+<summary><b>Side experiment: stateful turn engine &amp; planning AI running on GitHub Actions</b> (Soundwave vs Shockwave — click to play a turn)</summary>
 
-Visitors play Soundwave together against Shockwave's planning AI ([engine](https://github.com/RizgarOzan/RizgarOzan/tree/main/game)). Pick a move — a GitHub Action plays the turn in ~1 minute.
+<br>
+
+Visitors play Soundwave together against Shockwave's rule-based planning AI ([source](https://github.com/RizgarOzan/RizgarOzan/tree/main/game)). Pick a move — a GitHub Action plays the turn in ~1 minute.
 
 <!-- boss:start -->
 **Round 8** · Soundwave 1581/3000 HP, 28 EP · Shockwave 1911/3750. Pick Soundwave's move ↓
@@ -65,10 +79,6 @@ Visitors play Soundwave together against Shockwave's planning AI ([engine](https
 **Top damage this duel**: 🥇 @RizgarOzan 1569 · 🥈 @SemihAsln 270
 <!-- boss:end -->
 
-<details><summary>How Shockwave thinks</summary>
-
-Each round Soundwave moves, then Shockwave answers. Shockwave doesn't pick at random: he plans his next move from what you just did. Guard twice in a row and he crushes the guard, sit on full EP and he jams it, fall low and he goes for the finish, get him low and he repairs. MIND SCAN shows his next move and his reasoning. When he charges the LOGIC CANNON, GUARD or MIND SCAN.
+<sub>How Shockwave thinks: he plans from your previous move — guards twice get crushed, full EP gets jammed, low HP triggers repairs or finishers. Letter art inspired by [@jin_22ee](https://github.com/JIN2-ASCII). Soundwave &amp; Shockwave are Hasbro's Transformers (fan art).</sub>
 
 </details>
-
-<sub>Letter art inspired by [@jin_22ee](https://github.com/JIN2-ASCII). Soundwave and Shockwave are Hasbro's Transformers; this is fan art.</sub>
