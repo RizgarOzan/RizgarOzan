@@ -1,42 +1,36 @@
-<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan, AI systems and game programmer. C#, Python, Unity. Soundwave drawn one letter per pixel."></p>
+<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in colored letter-art."></p>
 
-**AI systems and game programmer. C#, Python, Unity. I also build LLM eval tooling: [Turkish RAG Eval](https://github.com/RizgarOzan/turkish-rag-eval) is now an MTEB task.**<br>
-Final year at Hacettepe University, graduating June 2027 · software intern at Barko Elektronik, Jul-Aug 2026 · looking for game/tools programmer and LLM-eval internships and new-grad roles in Europe and Turkey.
+**Systems, AI & game programmer — I build measurable backend services, evaluation harnesses, and deterministic engines.**<br>
+Final-year student at Hacettepe University (graduating June 2027) · Software Engineering Intern at **Barko Elektronik** (Jul–Aug 2026) · open to backend, AI systems, and game/tools roles in Turkey & Europe.
 
 <!-- summary:start -->
 **167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
 <!-- summary:end -->
 
-`C#` `Unity` `C++20` `WebAssembly` `Python` `FastAPI` `Docker` `local LLMs / RAG`
+`C# / .NET 10` `Go` `C++20` `Python` `PostgreSQL` `Docker` `Prometheus` `Unity` `WebAssembly` `RAG / Eval`
 
-[rizgarozan.github.io](https://rizgarozan.github.io) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [itch.io](https://rizgarozan.itch.io)
+[rizgarozan.github.io](https://rizgarozan.github.io) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [itch.io](https://rizgarozan.itch.io)
 
-<p><img src="assets/chip-1.svg" width="880" alt="Work"></p>
+### Featured work
 
 <p align="center">
-<a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.78 vs 0.50"></a>
-<a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000 of 1000 matches bit-identical"></a>
-<a href="https://github.com/RizgarOzan/match3-lab"><img src="assets/card-match3.svg" width="400" alt="Match3 Lab: greedy bot 100% vs random 70% on level 01"></a>
+  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="420" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.5% alert compression, live Chaos & Time-Travel demo"></a>
+  <a href="https://github.com/RizgarOzan/insider-notification"><img src="assets/card-notif.svg" width="420" alt="Notification Service: Go + Postgres SKIP LOCKED, 0 lost messages under 20% 503s and SIGKILL"></a><br>
+  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="420" alt="Turkish RAG Eval: nDCG@10 0.78 vs 0.50, MTEB task"></a>
+  <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="420" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
 
-| Project | What it is | Proof |
-|---|---|---|
-| [Turkish RAG Eval](https://github.com/RizgarOzan/turkish-rag-eval) | Turkish retrieval benchmark, in MTEB | nDCG@10 0.78 vs 0.50 |
-| [Lockstep Tactics](https://github.com/RizgarOzan/lockstep-tactics) | C++20 lockstep tactics game | 1000/1000 matches bit-identical · [play](https://rizgarozan.github.io/lockstep-tactics/) |
-| [Match3 Lab](https://github.com/RizgarOzan/match3-lab) | match-3 core, Unity tools, bot sim | greedy bot wins 50–100% vs random 3–70%, 7 levels, 1000 games each |
-| [TMP Glyph Audit](https://github.com/RizgarOzan/tmp-glyph-audit) | finds TextMeshPro text your fonts can't draw | 33 core tests |
+Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# rules core + bot simulator, [WebGL demo](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# font auditor on [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop & MCP server on [PyPI](https://pypi.org/project/playcal/)).
 
-<p><img src="assets/chip-2.svg" width="880" alt="Last mission"></p>
+### Experience
 
-<p align="center"><img src="assets/intercept-log.svg" width="440" alt="Internship log: Barko Elektronik, complete."></p>
+**Barko Elektronik** · Software Engineering Intern (Jul–Aug 2026, Ankara): deployed a local LLM stack (7 benchmarked models) behind Open WebUI + LDAP, built containerized FastAPI/Docker services feeding Oracle data into live Power BI dashboards, and unified internal apps behind Active Directory RBAC.
 
-**Barko Elektronik**, software intern, Jul-Aug 2026: local LLMs behind Open WebUI + LDAP, an Oracle to Power BI pipeline, FastAPI + Docker services.
+---
 
-## Duel: Soundwave vs Shockwave
+### Duel: Soundwave vs Shockwave
 
-<p align="center"><img src="assets/shockwave-radar.gif" width="880" alt="Shockwave is scanning"></p>
-
-Everyone who visits plays Soundwave in the same duel against Shockwave's planning AI. Turn engine and AI are in [game/](https://github.com/RizgarOzan/RizgarOzan/tree/main/game). Pick a move and a GitHub Action plays it in about a minute. If the picture looks unchanged, give it a few seconds and refresh.
+Visitors play Soundwave together against Shockwave's planning AI ([engine](https://github.com/RizgarOzan/RizgarOzan/tree/main/game)). Pick a move — a GitHub Action plays the turn in ~1 minute.
 
 <!-- boss:start -->
 **Round 8** · Soundwave 1581/3000 HP, 28 EP · Shockwave 1911/3750. Pick Soundwave's move ↓
@@ -73,7 +67,7 @@ Everyone who visits plays Soundwave in the same duel against Shockwave's plannin
 
 <details><summary>How Shockwave thinks</summary>
 
-Each round Soundwave moves, then Shockwave answers. Shockwave doesn't pick at random: he plans his next move from what you just did. Guard twice in a row and he crushes the guard, sit on full EP and he jams it, fall low and he goes for the finish, get him low and he repairs. MIND SCAN shows his next move and his reasoning. When he charges the LOGIC CANNON, GUARD or MIND SCAN. If someone moved before you, the page tells you and you pick again from the fresh board.
+Each round Soundwave moves, then Shockwave answers. Shockwave doesn't pick at random: he plans his next move from what you just did. Guard twice in a row and he crushes the guard, sit on full EP and he jams it, fall low and he goes for the finish, get him low and he repairs. MIND SCAN shows his next move and his reasoning. When he charges the LOGIC CANNON, GUARD or MIND SCAN.
 
 </details>
 
