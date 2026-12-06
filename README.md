@@ -1,23 +1,34 @@
-<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in animated colored ASCII."></p>
+<p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, Cloud &amp; AI Engineer. G1 Soundwave rendered in animated colored ASCII."></p>
 
-**Software Engineer — backend systems, AI evaluation harnesses, and deterministic engines.**<br>
-Final-year B.Sc. at Hacettepe University (June 2027) · Former Software Intern at **Barko Elektronik** · Ankara, Turkey.<br>
+**Software Engineer — distributed backend systems, telecom &amp; cloud AIOps, and AI evaluation.**<br>
+Final-year B.Sc. at Hacettepe University (June 2027) · Software Intern at **Barko Elektronik** (Jul-Aug 2026: 7 local LLMs, Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker) · Targeting SWE / Cloud / AI roles in Europe and Turkey.<br>
+Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `Apache Kafka` `Kubernetes` `Azure` `OpenTelemetry` `Prometheus` `PostgreSQL` `Redis` `Docker` `Unity`<br>
 [Portfolio](https://rizgarozan.github.io) · [CV (PDF)](https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [Email](mailto:rizgarozan7@gmail.com)
 
 <!-- summary:start -->
 **167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
 <!-- summary:end -->
 
-<p align="center"><img src="assets/telemetry-bar.svg" width="820" alt="Telemetry: 167 OSS PRs across 44 repos, 90/90 Top-1 AIOps, 0 lost SMS under SIGKILL, 1000/1000 3-compiler hashes"></p>
+<p align="center"><img src="assets/telemetry-bar.svg" width="820" alt="Telemetry: 167 OSS PRs across 44 repos, 90/90 Top-1 AIOps (.NET 10 + K8s), 400 ops/s Java 21 Kafka BSS, 1000/1000 C++20/WASM determinism"></p>
 
 <p align="center">
-  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.5% alert compression, live Chaos & Time-Travel demo"></a>
-  <a href="https://github.com/RizgarOzan/insider-notification"><img src="assets/card-notif.svg" width="400" alt="Notification Service: Go + Postgres SKIP LOCKED, 0 lost messages under 20% 503s and SIGKILL"></a><br>
-  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.78 vs 0.50, MTEB task"></a>
+  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.6% alert compression, K8s, Azure Bicep, OpenTelemetry, live demo"></a>
+  <a href="https://github.com/RizgarOzan/telco-billing-engine"><img src="assets/card-billing.svg" width="400" alt="telco-billing-engine: Java 21, Spring Boot 3, Kafka Transactional Outbox, DLT, K8s, Azure — 400 ACID ops/s, 0 double-billing"></a><br>
+  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.779 vs 0.501, upstream MTEB task #5615"></a>
   <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
 
-Also shipped: [**WaveBench**](https://github.com/RizgarOzan/wavebench) (WebGL2 + 2.1 KB WASM 2D Maxwell FDTD RF lab, [Live](https://rizgarozan.github.io/wavebench/)) · [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) (.NET 8 Roslyn PR analyzer &amp; SARIF Action) · [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 14k-game bot sim, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop &amp; MCP server, [PyPI](https://pypi.org/project/playcal/)).
+| Project | Stack | Measured proof |
+|---|---|---|
+| [**Nöbet**](https://github.com/RizgarOzan/nobet) · [Live](https://rizgarozan.github.io/nobet/) | C#, .NET 10, K8s, Azure Bicep, OpenTelemetry | 90/90 (100%) Top-1 root cause, 99.6% NOC alert compression at 92k samples/s (13 xUnit tests) |
+| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, K8s, Azure | Transactional Outbox + DLT + idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (9/9 tests) |
+| [**Turkish RAG Eval**](https://github.com/RizgarOzan/turkish-rag-eval) · [PyPI](https://pypi.org/project/turkish-rag-eval/) | Python, MTEB, Hugging Face, pytest | Merged upstream into `embeddings-benchmark/mteb` ([#5615](https://github.com/embeddings-benchmark/mteb/pull/5615)): 0.779 vs 0.501 nDCG@10 |
+| [**Lockstep Tactics**](https://github.com/RizgarOzan/lockstep-tactics) · [Live](https://rizgarozan.github.io/lockstep-tactics/) | C++20, WebAssembly, WebRTC | 1,000/1,000 bit-identical hashes across MSVC, Apple Clang and WASM (998/1,000 bot wins) |
+| [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) | C#, .NET 8, Roslyn, SARIF Action | AST-level C# PR static analyzer emitting GitHub Code Scanning SARIF (20/20 xUnit, 0 self-scan findings) |
+| [**WaveBench**](https://github.com/RizgarOzan/wavebench) · [Live](https://rizgarozan.github.io/wavebench/) | WebGL2, 2.1 KB WASM | Real-time 2D Maxwell FDTD RF wave propagation lab with Wi-Fi / 5G presets |
+| [**Notification Service**](https://github.com/RizgarOzan/insider-notification) | Go, PostgreSQL, Docker | `SKIP LOCKED` queue with lease recovery: 1,000 jobs sent in 10.5s under 20% 503s and `SIGKILL` |
+
+Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 12k-game parallel sim, 60 xUnit tests, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify MCP server, [PyPI](https://pypi.org/project/playcal/)).
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rizgarozan/"><img src="assets/intercept-log.svg" width="400" alt="Barko Elektronik software internship log: 7 local LLMs behind Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker"></a>
@@ -28,7 +39,7 @@ Also shipped: [**WaveBench**](https://github.com/RizgarOzan/wavebench) (WebGL2 +
 
 ---
 
-### Duel: Soundwave vs Shockwave
+## Duel: Soundwave vs Shockwave
 
 Live stateful turn engine &amp; planning AI running on GitHub Actions ([source](https://github.com/RizgarOzan/RizgarOzan/tree/main/game)). Pick a move — the workflow plays your turn in ~1 minute.
 
