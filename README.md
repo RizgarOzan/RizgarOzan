@@ -13,7 +13,7 @@ Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `Apache Kafka` `K
 
 <p align="center">
   <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.6% alert compression, K8s, Azure Bicep, OpenTelemetry, live demo"></a>
-  <a href="https://github.com/RizgarOzan/telco-billing-engine"><img src="assets/card-billing.svg" width="400" alt="telco-billing-engine: Java 21, Spring Boot 3, Kafka Transactional Outbox, DLT, K8s, Azure — 400 ACID ops/s, 0 double-billing"></a><br>
+  <a href="https://rizgarozan.github.io/telco-billing-engine/"><img src="assets/card-billing.svg" width="400" alt="telco-billing-engine: Java 21, Spring Boot 3, Kafka Transactional Outbox, DLT, Helm/K8s, Azure — 400 ACID ops/s, 0 double-billing, live demo"></a><br>
   <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.779 vs 0.501, upstream MTEB task #5615"></a>
   <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
@@ -21,7 +21,7 @@ Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `Apache Kafka` `K
 | Project | Stack | Measured proof |
 |---|---|---|
 | [**Nöbet**](https://github.com/RizgarOzan/nobet) · [Live](https://rizgarozan.github.io/nobet/) | C#, .NET 10, K8s, Azure Bicep, OpenTelemetry | 90/90 (100%) Top-1 root cause, 99.6% NOC alert compression at 92k samples/s (13 xUnit tests) |
-| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, K8s, Azure | Transactional Outbox + DLT + idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (9/9 tests) |
+| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) · [Live](https://rizgarozan.github.io/telco-billing-engine/) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, Helm/K8s, Azure | Transactional Outbox + DLT + idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (14/14 tests) |
 | [**Turkish RAG Eval**](https://github.com/RizgarOzan/turkish-rag-eval) · [PyPI](https://pypi.org/project/turkish-rag-eval/) | Python, MTEB, Hugging Face, pytest | Merged upstream into `embeddings-benchmark/mteb` ([#5615](https://github.com/embeddings-benchmark/mteb/pull/5615)): 0.779 vs 0.501 nDCG@10 |
 | [**Lockstep Tactics**](https://github.com/RizgarOzan/lockstep-tactics) · [Live](https://rizgarozan.github.io/lockstep-tactics/) | C++20, WebAssembly, WebRTC | 1,000/1,000 bit-identical hashes across MSVC, Apple Clang and WASM (998/1,000 bot wins) |
 | [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) | C#, .NET 8, Roslyn, SARIF Action | AST-level C# PR static analyzer emitting GitHub Code Scanning SARIF (20/20 xUnit, 0 self-scan findings) |
