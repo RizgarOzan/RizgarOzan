@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="68" viewBox="0 0 820 68">
+<title>System Telemetry: 167 merged OSS PRs, 90/90 AIOps Top-1, 0 lost SMS under SIGKILL, 1000/1000 3-compiler determinism</title>
+<defs>
+  <pattern id="sc" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".28"/></pattern>
+</defs>
+<style>
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.28}}
+  .led{animation:pulse 2.2s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-120px)}100%{transform:translateX(860px)}}
+  .beam{animation:sweep 4.2s linear infinite}
+  @media (prefers-reduced-motion:reduce){.led,.beam{animation:none}}
+</style>
+<rect x="1" y="1" width="818" height="66" rx="10" fill="#0B0A1A" stroke="#2B2660" stroke-width="1.5"/>
+<rect class="beam" x="0" y="2" width="110" height="2" fill="#D7261E" opacity=".85"/>
+
+<circle class="led" cx="24" cy="21" r="4" fill="#22C55E"/>
+<text x="36" y="25" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#8B96C8">TELEMETRY // VERIFIED</text>
+
+<line x1="206" y1="12" x2="206" y2="56" stroke="#23204E" stroke-width="1"/>
+<line x1="412" y1="12" x2="412" y2="56" stroke="#23204E" stroke-width="1"/>
+<line x1="618" y1="12" x2="618" y2="56" stroke="#23204E" stroke-width="1"/>
+
+<text x="24" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#FFB000">167 OSS PRs</text>
+<text x="142" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#8B96C8">44 repos</text>
+
+<text x="224" y="25" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="1.2" fill="#8B96C8">AIOPS · .NET 10</text>
+<text x="224" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#60A5FA">90/90 Top-1</text>
+<text x="342" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#8B96C8">99.5% cut</text>
+
+<text x="430" y="25" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="1.2" fill="#8B96C8">GO · POSTGRES</text>
+<text x="430" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#2DD4BF">0 Lost SMS</text>
+<text x="538" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#8B96C8">SIGKILL</text>
+
+<text x="636" y="25" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="1.2" fill="#8B96C8">C++20 · WASM</text>
+<text x="636" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#F3C623">1000/1000</text>
+<text x="734" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#8B96C8">bit-exact</text>
+
+<rect width="820" height="68" rx="10" fill="url(#sc)"/>
+</svg>
