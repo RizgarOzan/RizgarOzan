@@ -17,7 +17,7 @@ Final-year B.Sc. at Hacettepe University (June 2027) · Former Software Intern a
   <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
 </p>
 
-Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 14k-game bot simulator, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop & MCP server, [PyPI](https://pypi.org/project/playcal/)).
+Also shipped: [**WaveBench**](https://github.com/RizgarOzan/wavebench) (WebGL2 + 2.1 KB WASM 2D Maxwell FDTD RF lab, [Live](https://rizgarozan.github.io/wavebench/)) · [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) (.NET 8 Roslyn PR analyzer &amp; SARIF Action) · [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 14k-game bot sim, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify loop &amp; MCP server, [PyPI](https://pypi.org/project/playcal/)).
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rizgarozan/"><img src="assets/intercept-log.svg" width="400" alt="Barko Elektronik software internship log: 7 local LLMs behind Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker"></a>
