@@ -2,11 +2,11 @@
 
 **Software Engineer — distributed backend systems, telecom &amp; cloud AIOps, and AI evaluation.**<br>
 Final-year B.Sc. at Hacettepe University (June 2027) · Software Intern at **Barko Elektronik** (Jul-Aug 2026: 7 local LLMs, Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker) · Targeting SWE / Cloud / AI roles in Europe and Turkey.<br>
-Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `Apache Kafka` `Kubernetes` `Azure` `OpenTelemetry` `Prometheus` `PostgreSQL` `Redis` `Docker` `Unity`<br>
+Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `TypeScript` `Apache Kafka` `Kubernetes` `Azure` `OpenTelemetry` `Prometheus` `PostgreSQL` `Redis` `Docker` `Unity`<br>
 [Portfolio](https://rizgarozan.github.io) · [CV (PDF)](https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [Email](mailto:rizgarozan7@gmail.com)
 
 <!-- summary:start -->
-**167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
+**154 pull requests merged** across 43 external open-source projects (167 total across 44 repos), among them mteb, kornia, docling and unity-mcp.
 <!-- summary:end -->
 
 <p align="center"><img src="assets/telemetry-bar.svg" width="820" alt="Telemetry: 167 OSS PRs across 44 repos, 90/90 Top-1 AIOps (.NET 10 + K8s), 400 ops/s Java 21 Kafka BSS, 1000/1000 C++20/WASM determinism"></p>
@@ -20,12 +20,12 @@ Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `Apache Kafka` `K
 
 | Project | Stack | Measured proof |
 |---|---|---|
-| [**Nöbet**](https://github.com/RizgarOzan/nobet) · [Live](https://rizgarozan.github.io/nobet/) | C#, .NET 10, K8s, Azure Bicep, OpenTelemetry | 90/90 (100%) Top-1 root cause, 99.6% NOC alert compression at 92k samples/s (13 xUnit tests) |
-| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) · [Live](https://rizgarozan.github.io/telco-billing-engine/) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, Helm/K8s, Azure | Transactional Outbox + DLT + idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (14/14 tests) |
+| [**Nöbet**](https://github.com/RizgarOzan/nobet) · [Live](https://rizgarozan.github.io/nobet/) | C#, .NET 10, K8s, Azure Bicep, OpenTelemetry | 90/90 single-fault Top-1 root cause, 99.6% NOC alert compression at 92k samples/s (13 xUnit tests) |
+| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) · [Live](https://rizgarozan.github.io/telco-billing-engine/) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, Helm/K8s, Azure | Transactional Outbox + DLT + PK idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (14/14 tests) |
 | [**Turkish RAG Eval**](https://github.com/RizgarOzan/turkish-rag-eval) · [PyPI](https://pypi.org/project/turkish-rag-eval/) | Python, MTEB, Hugging Face, pytest | Merged upstream into `embeddings-benchmark/mteb` ([#5615](https://github.com/embeddings-benchmark/mteb/pull/5615)): 0.779 vs 0.501 nDCG@10 |
-| [**Lockstep Tactics**](https://github.com/RizgarOzan/lockstep-tactics) · [Live](https://rizgarozan.github.io/lockstep-tactics/) | C++20, WebAssembly, WebRTC | 1,000/1,000 bit-identical hashes across MSVC, Apple Clang and WASM (998/1,000 bot wins) |
-| [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) | C#, .NET 8, Roslyn, SARIF Action | AST-level C# PR static analyzer emitting GitHub Code Scanning SARIF (20/20 xUnit, 0 self-scan findings) |
-| [**WaveBench**](https://github.com/RizgarOzan/wavebench) · [Live](https://rizgarozan.github.io/wavebench/) | WebGL2, 2.1 KB WASM | Real-time 2D Maxwell FDTD RF wave propagation lab with Wi-Fi / 5G presets |
+| [**Lockstep Tactics**](https://github.com/RizgarOzan/lockstep-tactics) · [Live](https://rizgarozan.github.io/lockstep-tactics/) | C++20, WebAssembly, WebRTC | 1,000 matches × 600 ticks bit-identical hashes across MSVC, Apple Clang and WASM (64–89 ns/tick) |
+| [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) | C#, .NET 8, Roslyn, SARIF Action | Offline Roslyn diff analyzer (8 custom rules, zero LLM): 62 matches across 120,882 LOC in Dapper/Polly/Serilog/eShop (20/20 xUnit) |
+| [**WaveBench**](https://github.com/RizgarOzan/wavebench) · [Live](https://rizgarozan.github.io/wavebench/) | TypeScript, WebGL2, 2.10 KB WASM | 2D Maxwell FDTD wave lab: 159.7 Mcells/s (2.06× JS), 87.1 dB PML, 5G 8-element phased array (7/7 tests) |
 | [**Notification Service**](https://github.com/RizgarOzan/insider-notification) | Go, PostgreSQL, Docker | `SKIP LOCKED` queue with lease recovery: 1,000 jobs sent in 10.5s under 20% 503s and `SIGKILL` |
 
 Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 12k-game parallel sim, 60 xUnit tests, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify MCP server, [PyPI](https://pypi.org/project/playcal/)).
