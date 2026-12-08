@@ -6,7 +6,7 @@ Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `TypeScript` `Apa
 [Portfolio](https://rizgarozan.github.io) · [CV (PDF)](https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [Email](mailto:rizgarozan7@gmail.com)
 
 <!-- summary:start -->
-**154 pull requests merged** across 43 external open-source projects (167 total across 44 repos), among them mteb, kornia, docling and unity-mcp.
+**167 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more in review.
 <!-- summary:end -->
 
 <p align="center"><img src="assets/telemetry-bar.svg" width="820" alt="Telemetry: 167 OSS PRs across 44 repos, 90/90 Top-1 AIOps (.NET 10 + K8s), 400 ops/s Java 21 Kafka BSS, 1000/1000 C++20/WASM determinism"></p>
