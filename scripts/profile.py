@@ -1,4 +1,4 @@
-"""Refresh the open-source line in README.md (the summary block under the boss fight).
+"""Refresh the open-source line in README.md (the summary block above the game).
 
 Runs daily in .github/workflows/profile.yml. Locally:
     GITHUB_TOKEN=$(gh auth token) python scripts/profile.py
@@ -84,7 +84,7 @@ def oss_summary(merged, open_):
     line = (f"**{n} pull request{'s' * (n != 1)} merged** into {projects} "
             f"project{'s' * (projects != 1)} I don't own{among}.")
     if open_["issueCount"]:
-        line += f" {open_['issueCount']} more in review."
+        line += f" {open_['issueCount']} more open."
     return line
 
 

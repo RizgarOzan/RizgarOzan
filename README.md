@@ -9,7 +9,7 @@
 | Project | What you can check |
 |---|---|
 | [Nöbet](https://github.com/RizgarOzan/nobet) · C# / .NET | [Replay a database outage](https://rizgarozan.github.io/nobet/) and trace 136 simulated alerts back to one incident across ten services. |
-| [RAG Regression Check](https://github.com/marketplace/actions/rag-regression-check) · `Python` | [Run it on a pull request](https://github.com/RizgarOzan/rag-regression-check#try-it) to catch a drop in search quality. It compares ranked IDs across languages without a model or API key. |
+| [RAG Regression Check](https://github.com/marketplace/actions/rag-regression-check) · `Python` | [Run it on a pull request](https://github.com/RizgarOzan/rag-regression-check#add-the-check-to-a-pull-request) to catch a drop in search quality. It compares ranked IDs across languages without a model or API key. |
 | [Turkish RAG Eval](https://github.com/RizgarOzan/turkish-rag-eval) · Retrieval | [Explore 58 questions](https://github.com/RizgarOzan/turkish-rag-eval#readme) and see when keyword search beats a hybrid ranker. [MTEB integrated the benchmark](https://github.com/embeddings-benchmark/mteb/pull/5615). |
 | [Telco Billing Engine](https://github.com/RizgarOzan/telco-billing-engine) · Java / Kafka | [Try the billing console](https://rizgarozan.github.io/telco-billing-engine/). The engine uses event IDs to prevent a retry from charging a customer twice. |
 | [Lockstep Tactics](https://github.com/RizgarOzan/lockstep-tactics) · `C++20` / WebAssembly | [Check the determinism tests](https://github.com/RizgarOzan/lockstep-tactics/blob/main/.github/workflows/determinism.yml). All 1,000 seeded matches produced matching final hashes on MSVC, Apple Clang and WebAssembly. |
@@ -17,7 +17,7 @@
 ## Open source
 
 <!-- summary:start -->
-**168 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 9 more in review.
+**168 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 9 more open.
 <!-- summary:end -->
 
 Here are three of my fixes.

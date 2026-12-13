@@ -20,7 +20,7 @@ def main():
     # the line reports the true totals and names the featured projects, busiest first
     summary = p.oss_summary(merged, open_)
     assert summary == ("**5 pull requests merged** into 4 projects I don't own, "
-                       "among them mteb and LightRAG. 1 more in review."), summary
+                       "among them mteb and LightRAG. 1 more open."), summary
 
     # no featured merges and nothing open: no "among them", no review count
     bare = p.oss_summary({"issueCount": 1, "nodes": [pr("mdn/content")]}, {"issueCount": 0})
