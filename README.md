@@ -1,43 +1,46 @@
 <p align="center"><img src="assets/hero.gif" width="880" alt="Rızgar Ozan — Systems, Cloud &amp; AI Engineer. G1 Soundwave rendered in animated colored ASCII."></p>
 
-**Software Engineer — distributed backend systems, telecom &amp; cloud AIOps, and AI evaluation.**<br>
-Final-year B.Sc. at Hacettepe University (June 2027) · Software Intern at **Barko Elektronik** (Jul-Aug 2026: 7 local LLMs, Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker) · Targeting SWE / Cloud / AI roles in Europe and Turkey.<br>
-Stack: `C#` `.NET 10` `C++20` `Java 21` `Spring Boot` `Python` `TypeScript` `Apache Kafka` `Kubernetes` `Azure` `OpenTelemetry` `Prometheus` `PostgreSQL` `Redis` `Docker` `Unity`<br>
+**I build backend systems and tools for evaluating search.** I’m finishing my degree at Hacettepe University in June 2027 and looking for software engineering roles in Europe and Turkey.
+
 [Portfolio](https://rizgarozan.github.io) · [CV (PDF)](https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/rizgarozan/) · [Hugging Face](https://huggingface.co/RizgarOzan) · [Email](mailto:rizgarozan7@gmail.com)
+
+## Selected work
+
+| Project | What you can check |
+|---|---|
+| [Nöbet](https://github.com/RizgarOzan/nobet) · C# / .NET | [Replay a database outage](https://rizgarozan.github.io/nobet/) and trace 136 simulated alerts back to one incident across ten services. |
+| [RAG Regression Check](https://github.com/marketplace/actions/rag-regression-check) · `Python` | [Run it on a pull request](https://github.com/RizgarOzan/rag-regression-check#try-it) to catch a drop in search quality. It compares ranked IDs across languages without a model or API key. |
+| [Turkish RAG Eval](https://github.com/RizgarOzan/turkish-rag-eval) · Retrieval | [Explore 58 questions](https://github.com/RizgarOzan/turkish-rag-eval#readme) and see when keyword search beats a hybrid ranker. [MTEB integrated the benchmark](https://github.com/embeddings-benchmark/mteb/pull/5615). |
+| [Telco Billing Engine](https://github.com/RizgarOzan/telco-billing-engine) · Java / Kafka | [Try the billing console](https://rizgarozan.github.io/telco-billing-engine/). The engine uses event IDs to prevent a retry from charging a customer twice. |
+| [Lockstep Tactics](https://github.com/RizgarOzan/lockstep-tactics) · `C++20` / WebAssembly | [Check the determinism tests](https://github.com/RizgarOzan/lockstep-tactics/blob/main/.github/workflows/determinism.yml). All 1,000 seeded matches produced matching final hashes on MSVC, Apple Clang and WebAssembly. |
+
+## Open source
 
 <!-- summary:start -->
 **168 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 9 more in review.
 <!-- summary:end -->
 
-<p align="center"><img src="assets/telemetry-bar.svg" width="820" alt="Telemetry: 167 OSS PRs across 44 repos, 90/90 Top-1 AIOps (.NET 10 + K8s), 400 ops/s Java 21 Kafka BSS, 1000/1000 C++20/WASM determinism"></p>
+Here are three of my fixes.
 
-<p align="center">
-  <a href="https://rizgarozan.github.io/nobet/"><img src="assets/card-nobet.svg" width="400" alt="Nöbet: 90/90 Top-1 root-cause accuracy, 99.6% alert compression, K8s, Azure Bicep, OpenTelemetry, live demo"></a>
-  <a href="https://rizgarozan.github.io/telco-billing-engine/"><img src="assets/card-billing.svg" width="400" alt="telco-billing-engine: Java 21, Spring Boot 3, Kafka Transactional Outbox, DLT, Helm/K8s, Azure — 400 ACID ops/s, 0 double-billing, live demo"></a><br>
-  <a href="https://github.com/RizgarOzan/turkish-rag-eval"><img src="assets/card-rag.svg" width="400" alt="Turkish RAG Eval: nDCG@10 0.779 vs 0.501, upstream MTEB task #5615"></a>
-  <a href="https://rizgarozan.github.io/lockstep-tactics/"><img src="assets/card-lockstep.svg" width="400" alt="Lockstep Tactics: 1000/1000 bit-identical matches across MSVC, Apple clang and WebAssembly"></a>
-</p>
+- [Docling](https://github.com/docling-project/docling/pull/4761) keeps AsciiDoc tables intact across blank lines and wrapped rows.
+- [Kornia](https://github.com/kornia/kornia/pull/5794) keeps histogram matching output within the template’s range.
+- [MTEB](https://github.com/embeddings-benchmark/mteb/pull/5633) preserves the benchmark when joining revisions of a result.
 
-| Project | Stack | Measured proof |
-|---|---|---|
-| [**Nöbet**](https://github.com/RizgarOzan/nobet) · [Live](https://rizgarozan.github.io/nobet/) | C#, .NET 10, K8s, Azure Bicep, OpenTelemetry | 90/90 single-fault Top-1 root cause, 99.6% NOC alert compression at 92k samples/s (13 xUnit tests) |
-| [**telco-billing-engine**](https://github.com/RizgarOzan/telco-billing-engine) · [Live](https://rizgarozan.github.io/telco-billing-engine/) | Java 21, Spring Boot 3, Kafka, Postgres, Redis, Helm/K8s, Azure | Transactional Outbox + DLT + PK idempotency; ~400 ACID ops/s, p99 6.2 ms, 0 double-billing (14/14 tests) |
-| [**Turkish RAG Eval**](https://github.com/RizgarOzan/turkish-rag-eval) · [PyPI](https://pypi.org/project/turkish-rag-eval/) | Python, MTEB, Hugging Face, pytest | Merged upstream into `embeddings-benchmark/mteb` ([#5615](https://github.com/embeddings-benchmark/mteb/pull/5615)): 0.779 vs 0.501 nDCG@10 |
-| [**Lockstep Tactics**](https://github.com/RizgarOzan/lockstep-tactics) · [Live](https://rizgarozan.github.io/lockstep-tactics/) | C++20, WebAssembly, WebRTC | 1,000 matches × 600 ticks bit-identical hashes across MSVC, Apple Clang and WASM (64–89 ns/tick) |
-| [**dotnet-ai-pr-reviewer**](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer) | C#, .NET 8, Roslyn, SARIF Action | Offline Roslyn diff analyzer (8 custom rules, zero LLM): 62 matches across 120,882 LOC in Dapper/Polly/Serilog/eShop (20/20 xUnit) |
-| [**WaveBench**](https://github.com/RizgarOzan/wavebench) · [Live](https://rizgarozan.github.io/wavebench/) | TypeScript, WebGL2, 2.10 KB WASM | 2D Maxwell FDTD wave lab: 159.7 Mcells/s (2.06× JS), 87.1 dB PML, 5G 8-element phased array (7/7 tests) |
-| [**Notification Service**](https://github.com/RizgarOzan/insider-notification) | Go, PostgreSQL, Docker | `SKIP LOCKED` queue with lease recovery: 1,000 jobs sent in 10.5s under 20% 503s and `SIGKILL` |
+## Experience and writing
 
-Also shipped: [**Match3 Lab**](https://github.com/RizgarOzan/match3-lab) (pure C# core + 12k-game parallel sim, 60 xUnit tests, [WebGL](https://rizgarozan.github.io/match3-lab/)) · [**TMP Glyph Audit**](https://github.com/RizgarOzan/tmp-glyph-audit) (Unity C# CI auditor, [OpenUPM](https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/)) · [**playcal**](https://github.com/RizgarOzan/playcal) (edit-settle-verify MCP server, [PyPI](https://pypi.org/project/playcal/)).
+At **Barko Elektronik** (Jul-Aug 2026), I worked with seven local language models, Open WebUI + LDAP and FastAPI + Docker. I also helped move data from Oracle to Power BI.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rizgarozan/"><img src="assets/intercept-log.svg" width="400" alt="Barko Elektronik software internship log: 7 local LLMs behind Open WebUI + LDAP, Oracle to Power BI, FastAPI + Docker"></a>
-  <a href="https://rizgarozan.github.io/yazilar/msvc-unordered-map.html"><img src="assets/field-notes.svg" width="400" alt="OSS and technical writing dispatch: MTEB 23, kornia 18, unity-mcp 9, docling 8, plus MSVC and Turkish BM25 write-ups"></a>
-</p>
+[Why the same C++ simulation diverged across compilers](https://rizgarozan.github.io/yazilar/msvc-unordered-map.html) · [When an embedding model beat BM25 in Turkish](https://rizgarozan.github.io/yazilar/turkce-bm25.html)
 
-<sub>Writing: <a href="https://rizgarozan.github.io/yazilar/msvc-unordered-map.html">It worked on MSVC (0 / 881 / 860 compiler drift)</a> · <a href="https://rizgarozan.github.io/yazilar/turkce-bm25.html">The model that beat BM25 in Turkish</a></sub>
+<details>
+<summary>More projects, including game development</summary>
 
----
+[Match3 Lab](https://github.com/RizgarOzan/match3-lab) (`Unity`) · [Notification Service](https://github.com/RizgarOzan/insider-notification) · [WaveBench](https://github.com/RizgarOzan/wavebench) · [.NET PR Reviewer](https://github.com/RizgarOzan/dotnet-ai-pr-reviewer)
+
+</details>
+
+<details>
+<summary>Play a turn in the GitHub Actions game behind this profile</summary>
 
 ## Duel: Soundwave vs Shockwave
 
@@ -83,3 +86,5 @@ Each round Soundwave moves, then Shockwave answers. Shockwave doesn't pick at ra
 </details>
 
 <sub>Letter art inspired by [@jin_22ee](https://github.com/JIN2-ASCII). Soundwave and Shockwave are Hasbro's Transformers; this is fan art.</sub>
+
+</details>
