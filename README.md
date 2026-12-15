@@ -17,7 +17,7 @@
 ## Open source
 
 <!-- summary:start -->
-**168 pull requests merged** into 44 projects I don't own, among them mteb, kornia, docling and unity-mcp. 10 more open.
+**169 pull requests merged** into 44 projects I don't own, among them mteb, kornia, unity-mcp and docling. 9 more open.
 <!-- summary:end -->
 
 Here are three of my fixes.
