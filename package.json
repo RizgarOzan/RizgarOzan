@@ -1,7 +1,14 @@
 {
  "private": true,
- "description": "Soundwave vs Shockwave, a duel played from the README",
+ "description": "RizgarOzan GitHub profile README — Soundwave header and animated square SVG cards",
  "scripts": {
-  "test": "node --test game/test/*.test.js game/test/*.test.mjs"
+  "fetch": "node profile/fetch.mjs",
+  "render": "node profile/render.mjs",
+  "test": "node --test profile/test.mjs"
+ },
+ "dependencies": {
+  "@fontsource/jetbrains-mono": "5.3.1",
+  "simple-icons": "16.41.0",
+  "subset-font": "2.10.0"
  }
 }

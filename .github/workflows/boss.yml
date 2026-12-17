@@ -13,7 +13,7 @@ permissions:
   issues: write
 jobs:
   play:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'boss:')
+    if: false
     runs-on: ubuntu-latest
     env:
       NUMBER: ${{ github.event.issue.number }}

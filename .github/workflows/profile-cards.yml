@@ -1,0 +1,50 @@
+name: Profile cards
+
+on:
+  schedule:
+    # Runs automatically every 2-3 days at 06:00 UTC (09:00 TRT) without month-end back-to-back runs
+    - cron: "0 6 1-29/2 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/profile-cards.yml"
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - run: node profile/render.mjs
+      - run: npm test
+      - name: Commit updated cards if changed
+        run: |
+          git add profile/cards README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          for try in 1 2 3; do
+            git push && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1

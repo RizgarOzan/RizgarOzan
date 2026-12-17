@@ -1,0 +1,211 @@
+{
+  "username": "RizgarOzan",
+  "headerImage": {
+    "src": "assets/hero.gif",
+    "width": 880,
+    "alt": "Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in animated colored ASCII."
+  },
+  "theme": {
+    "name": "soundwave",
+    "dark": {
+      "bg": "#0A0D1A",
+      "bgElevated": "#0F1528",
+      "border": "#1E2B4F",
+      "borderSubtle": "#16203D",
+      "text": "#F2ECDC",
+      "textSecondary": "#8799BE",
+      "textMuted": "#586B94",
+      "accent": "#4D89FF",
+      "accentBright": "#94C6F4",
+      "visorRed": "#DD343B",
+      "cassetteGold": "#EEA838",
+      "squares": [
+        "#121A30",
+        "#1B3163",
+        "#2B54A8",
+        "#3F72E9",
+        "#78B3FF"
+      ],
+      "streakHighlight": "#EEA838"
+    },
+    "light": {
+      "bg": "#F6F8FA",
+      "bgElevated": "#FFFFFF",
+      "border": "#D0D7DE",
+      "borderSubtle": "#DCE3EC",
+      "text": "#0B1124",
+      "textSecondary": "#4D5F82",
+      "textMuted": "#6E7F9E",
+      "accent": "#295CE0",
+      "accentBright": "#1B44B5",
+      "visorRed": "#C9262E",
+      "cassetteGold": "#C67D10",
+      "squares": [
+        "#E4EBF5",
+        "#BCD1F5",
+        "#7AA6F5",
+        "#3A6EE8",
+        "#1A43A8"
+      ],
+      "streakHighlight": "#D9820B"
+    }
+  },
+  "about": [
+    {
+      "message": "Software Engineer — backend systems, AI search evaluation & game tooling",
+      "date": "today",
+      "head": true
+    },
+    {
+      "message": "{{EXT_PRS}} PRs merged across {{EXT_REPOS}} external OSS repos (mteb, kornia, Babylon.js, docling, unity-mcp)",
+      "date": "live"
+    },
+    {
+      "message": "shipped Nöbet (.NET 10 AIOps, 90/90 root-cause) & Telco Billing (Java 21/Kafka, 0 duplicate charges)",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "published RAG Regression Check Action & merged Turkish benchmark into MTEB (#5615)",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "built Lockstep Tactics (1000/1000 C++20/WASM), Match3 Lab (12k sims) & Go queue",
+      "date": "2026"
+    },
+    {
+      "message": "Software Intern @ Barko Elektronik: 7 local LLMs, Open WebUI+LDAP, FastAPI, Oracle->Power BI",
+      "date": "Jul-Aug 2026"
+    },
+    {
+      "message": "B.Sc. CEIT @ Hacettepe University, Ankara · Expected June 2027 (open: Europe & TR SWE)",
+      "date": "2023-2027"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C#", "icon": "custom:csharp" },
+    { "name": ".NET 10", "slug": "dotnet" },
+    { "name": "C++20", "slug": "cplusplus" },
+    { "name": "Java 21", "icon": "custom:java" },
+    { "name": "Go", "slug": "go" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Spring Boot", "slug": "springboot" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Kafka", "slug": "apachekafka" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Kubernetes", "slug": "kubernetes" },
+    { "name": "Azure", "icon": "custom:azure" },
+    { "name": "OpenTelemetry", "slug": "opentelemetry" },
+    { "name": "Prometheus", "slug": "prometheus" },
+    { "name": "GitHub Actions", "slug": "githubactions" },
+    { "name": "WebAssembly", "slug": "webassembly" },
+    { "name": "Unity 6", "slug": "unity" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "nobet",
+      "title": "Nöbet",
+      "url": "https://github.com/RizgarOzan/nobet",
+      "description": ".NET 10 AIOps engine: identified root cause in 90/90 fault cases with 99.6% alert compression.",
+      "language": "C#",
+      "languageColor": "#4D89FF",
+      "tags": [".NET 10", "Kubernetes", "OpenTelemetry"]
+    },
+    {
+      "name": "telco-billing-engine",
+      "title": "Telco Billing Engine",
+      "url": "https://github.com/RizgarOzan/telco-billing-engine",
+      "description": "Transactional Outbox + Kafka DLT billing engine: ~400 ACID ops/s at p99 6.2ms, zero duplicate charges.",
+      "language": "Java",
+      "languageColor": "#EEA838",
+      "tags": ["Java 21", "Spring Boot", "Kafka"]
+    },
+    {
+      "name": "rag-regression-check",
+      "title": "RAG Regression Check",
+      "url": "https://github.com/RizgarOzan/rag-regression-check",
+      "description": "GitHub Action catching search quality drops on pull requests across languages with zero API keys.",
+      "language": "Python",
+      "languageColor": "#58A6FF",
+      "tags": ["GitHub Action", "Search Eval", "CI"]
+    },
+    {
+      "name": "turkish-rag-eval",
+      "title": "Turkish RAG Eval",
+      "url": "https://github.com/RizgarOzan/turkish-rag-eval",
+      "description": "Turkish retrieval benchmark integrated into MTEB (#5615); nDCG@10 0.781 (best) vs 0.501 (default).",
+      "language": "Python",
+      "languageColor": "#58A6FF",
+      "tags": ["MTEB", "PyPI", "Benchmark"]
+    },
+    {
+      "name": "lockstep-tactics",
+      "title": "Lockstep Tactics",
+      "url": "https://github.com/RizgarOzan/lockstep-tactics",
+      "description": "1,000 seeded matches bit-identical across MSVC, Apple Clang and WebAssembly (64-89 ns/tick).",
+      "language": "C++20",
+      "languageColor": "#DD343B",
+      "tags": ["C++20", "WebAssembly", "WebRTC"]
+    },
+    {
+      "name": "match3-lab",
+      "title": "Match3 Lab",
+      "url": "https://github.com/RizgarOzan/match3-lab",
+      "description": "Engine-free C# rules core + parallel bot difficulty simulator: 12,000 games in ~5s, 60 core tests.",
+      "language": "C#",
+      "languageColor": "#4D89FF",
+      "tags": ["Unity 6", ".NET CLI", "Simulation"]
+    },
+    {
+      "name": "tmp-glyph-audit",
+      "title": "TMP Glyph Audit",
+      "url": "https://github.com/RizgarOzan/tmp-glyph-audit",
+      "description": "OpenUPM Unity package walking scenes & prefabs through TMP fallback chains to catch missing glyphs in CI.",
+      "language": "C#",
+      "languageColor": "#4D89FF",
+      "tags": ["Unity", "OpenUPM", "CI Tool"]
+    },
+    {
+      "name": "wavebench",
+      "title": "WaveBench",
+      "url": "https://github.com/RizgarOzan/wavebench",
+      "description": "2D Maxwell FDTD RF wave simulator in WebGL2 + 2.1 KB WASM running at 159.7 Mcells/s.",
+      "language": "TypeScript",
+      "languageColor": "#2DD4BF",
+      "tags": ["WebGL2", "WASM", "FDTD"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://rizgarozan.github.io",
+      "icon": "custom:globe"
+    },
+    {
+      "label": "CV / PDF",
+      "url": "https://rizgarozan.github.io/assets/cv/Rizgar_Ozan_CV.pdf",
+      "icon": "custom:file"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rizgarozan/",
+      "icon": "custom:linkedin"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/RizgarOzan",
+      "slug": "huggingface"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:rizgarozan7@gmail.com",
+      "icon": "custom:mail"
+    }
+  ]
+}
