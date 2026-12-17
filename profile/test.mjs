@@ -149,7 +149,7 @@ test('5. Stack card includes all 24 core skills across CV, portfolio, and flagsh
 
 test('6. README.md preserves Soundwave hero.gif, uses <picture> light/dark switching, wraps links, and removes Duel', async () => {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
-  const readme = await fs.readFile(README_PATH, 'utf8');
+  const readme = (await fs.readFile(README_PATH, 'utf8')).replace(/\r\n/g, '\n');
 
   assert.ok(readme.trimStart().startsWith('<p align="center">\n  <img src="assets/hero.gif"'), 'README must open with assets/hero.gif');
   const heroStat = await fs.stat(path.join(ROOT, config.headerImage.src));
