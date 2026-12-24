@@ -98,17 +98,17 @@
     
       <g class="e1">
         <rect x="42.5" y="124.5" width="11" height="11" rx="2.5" fill="#3F72E9"/>
-        <text x="72" y="135" class="mono" font-size="14" fill="#586B94">aae0b14</text>
+        <text x="72" y="135" class="mono" font-size="14" fill="#586B94">4812792</text>
         
-        <text x="148.0" y="135" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">169 PRs merged across 44 external OSS repos (mteb, kornia, Babylon.js, docling, unity-mcp)</text>
+        <text x="148.0" y="135" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">155 PRs merged across 42 external OSS repos (mteb, kornia, Babylon.js, docling, unity-mcp)</text>
         <text x="1244" y="135" text-anchor="end" class="mono" font-size="13.5" fill="#8799BE">live</text>
       </g>
     
       <g class="e2">
         <rect x="42.5" y="168.5" width="11" height="11" rx="2.5" fill="#2B54A8"/>
-        <text x="72" y="179" class="mono" font-size="14" fill="#586B94">6949ce5</text>
+        <text x="72" y="179" class="mono" font-size="14" fill="#586B94">65f2567</text>
         
-        <text x="148.0" y="179" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">shipped Nöbet (.NET 10 AIOps, 90/90 root-cause) &amp; Telco Billing (Java 21/Kafka, 0 duplicate charges)</text>
+        <text x="148.0" y="179" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">built Nöbet (.NET 10, tested on simulated faults) &amp; Telco Billing (Java 21, tested on H2)</text>
         <text x="1244" y="179" text-anchor="end" class="mono" font-size="13.5" fill="#8799BE">Dec 2026</text>
       </g>
     
@@ -122,9 +122,9 @@
     
       <g class="e4">
         <rect x="42.5" y="256.5" width="11" height="11" rx="2.5" fill="#3F72E9"/>
-        <text x="72" y="267" class="mono" font-size="14" fill="#586B94">d6c066b</text>
+        <text x="72" y="267" class="mono" font-size="14" fill="#586B94">b72460b</text>
         
-        <text x="148.0" y="267" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">built Lockstep Tactics (1000/1000 C++20/WASM), Match3 Lab (12k sims) &amp; Go queue</text>
+        <text x="148.0" y="267" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">built Lockstep Tactics (1000/1000 C++20/WASM), Match3 Lab (14k sims) &amp; Go queue</text>
         <text x="1244" y="267" text-anchor="end" class="mono" font-size="13.5" fill="#8799BE">2026</text>
       </g>
     
@@ -138,9 +138,9 @@
     
       <g class="e6">
         <rect x="42.5" y="344.5" width="11" height="11" rx="2.5" fill="#78B3FF"/>
-        <text x="72" y="355" class="mono" font-size="14" fill="#586B94">cd6f266</text>
+        <text x="72" y="355" class="mono" font-size="14" fill="#586B94">a37c142</text>
         
-        <text x="148.0" y="355" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">B.Sc. CEIT @ Hacettepe University, Ankara · Expected June 2027 (open: Europe &amp; TR SWE)</text>
+        <text x="148.0" y="355" class="mono" font-size="14.5" font-weight="400" fill="#F2ECDC">B.Sc. CEIT @ Hacettepe University, Ankara · Expected July 2027 (open: Europe &amp; TR SWE)</text>
         <text x="1244" y="355" text-anchor="end" class="mono" font-size="13.5" fill="#8799BE">2023-2027</text>
       </g>
     

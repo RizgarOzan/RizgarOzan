@@ -1026,30 +1026,20 @@ function linkedPictureBlock(href, baseName, widthAttr, altText) {
 function generateReadme(config, data) {
   const chunks = [];
 
-  // 0. Preserved G1 Soundwave animated ASCII header
+  // 0. Static header banner, light/dark
   chunks.push(
-    `<p align="center">\n  <img src="${esc(config.headerImage.src)}" width="100%" alt="${esc(config.headerImage.alt)}">\n</p>`
+    `<p align="center">\n  <picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">\n  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">\n  <img src="assets/hero-dark.svg" width="100%" alt="${esc(config.headerImage.alt)}">\n  </picture>\n</p>`
+  );
+
+  // Plain text: cards are unreadable on phones and invisible to search
+  chunks.push(
+    'I build backend services, search evaluation tools and small games. Final-year student at Hacettepe University, graduating in July 2027.\n\nStart with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), play [Lockstep Tactics](https://rizgarozan.github.io/lockstep-tactics/) in the browser, or read my [merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARizgarOzan+-user%3ARizgarOzan&type=pullrequests).'
   );
 
   // 1. About
-  const aboutAlt = `About Rızgar Ozan — Software Engineer (backend systems, AI search evaluation, game tooling). ${data.stats.externalMergedPrs || 169} PRs merged across ${data.stats.externalRepos || 44} external OSS repos. Software Intern at Barko Elektronik. B.Sc. CEIT at Hacettepe University (June 2027).`;
+  const aboutAlt = `About Rızgar Ozan — Software Engineer (backend systems, AI search evaluation, game tooling). ${data.stats.externalMergedPrs || 155} PRs merged across ${data.stats.externalRepos || 42} external OSS repos. Software Intern at Barko Elektronik. B.Sc. CEIT at Hacettepe University (July 2027).`;
   chunks.push(
     `<p align="center">\n  ${pictureBlock('about', '100%', aboutAlt)}\n</p>`
-  );
-
-  // 2. Stack
-  chunks.push(
-    `<p align="center">\n  ${pictureBlock('stack', '100%', `Stack: ${config.stack.map((s) => s.name).join(', ')}`)}\n</p>`
-  );
-
-  // 3. Stats + Languages (48.8% + 48.8% so pairs never wrap on 360px mobile)
-  chunks.push(
-    `<p align="center">\n  ${pictureBlock('stats', '48.8%', `GitHub Stats: ${fmtNum(data.stats.commits)} commits, ${fmtNum(data.stats.prs)} merged PRs, ${fmtNum(data.stats.externalMergedPrs)} external OSS PRs across ${fmtNum(data.stats.externalRepos)} repos, ${fmtNum(data.stats.repos)} public repos`)}\n  ${pictureBlock('languages', '48.8%', 'Top programming languages across public repositories')}\n</p>`
-  );
-
-  // 4. Streak
-  chunks.push(
-    `<p align="center">\n  ${pictureBlock('streak', '100%', `Contribution Streak: ${fmtNum(data.calendar.totalContributions)} yearly contributions, longest streak ${data.calendar.longestStreak.count} days`)}\n</p>`
   );
 
   // 5. Projects heading + pairs of 49% clickable project cards
@@ -1068,6 +1058,11 @@ function generateReadme(config, data) {
     }
     chunks.push(`<p align="center">\n  ${row.join('\n  ')}\n</p>`);
   }
+
+  // 2. Stack
+  chunks.push(
+    `<p align="center">\n  ${pictureBlock('stack', '100%', `Stack: ${config.stack.map((s) => s.name).join(', ')}`)}\n</p>`
+  );
 
   // 6. Links row (5 buttons at 18.5% width so all 5 stay on one row even on 360px mobile)
   const linkWidth = config.links.length === 4 ? '23.5%' : '18.5%';

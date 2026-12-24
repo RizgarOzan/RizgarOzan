@@ -166,7 +166,7 @@ async function main() {
     pageInfo = next.user.repositories.pageInfo;
   }
 
-  const prQuery = `author:${login} type:pr -user:${login} is:merged`;
+  const prQuery = `author:${login} type:pr -user:${login} is:merged -repo:Parithosh-Varma/snapclaim -repo:muhammad-hassaan-y2/Twin-`;
   const extFirst = await graphql(token, EXT_PR_QUERY, { q: prQuery, after: null });
   const extNodes = [...extFirst.search.nodes];
   let extPage = extFirst.search.pageInfo;

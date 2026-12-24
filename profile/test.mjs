@@ -147,19 +147,21 @@ test('5. Stack card includes all 24 core skills across CV, portfolio, and flagsh
   }
 });
 
-test('6. README.md preserves Soundwave hero.gif, uses <picture> light/dark switching, wraps links, and removes Duel', async () => {
+test('6. README.md opens with the static light/dark header banner, uses <picture> light/dark switching, wraps links, and removes Duel', async () => {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
   const readme = (await fs.readFile(README_PATH, 'utf8')).replace(/\r\n/g, '\n');
 
-  assert.ok(readme.trimStart().startsWith('<p align="center">\n  <img src="assets/hero.gif"'), 'README must open with assets/hero.gif');
-  const heroStat = await fs.stat(path.join(ROOT, config.headerImage.src));
-  assert.ok(heroStat.isFile(), 'assets/hero.gif must exist');
+  assert.ok(readme.trimStart().startsWith('<p align="center">\n  <picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">'), 'README must open with the static header <picture>');
+  for (const f of ['assets/hero-light.svg', 'assets/hero-dark.svg']) {
+    assert.ok((await fs.stat(path.join(ROOT, f))).isFile(), f + ' must exist');
+  }
+  assert.ok(!readme.includes('hero.gif'), 'README must not reference hero.gif');
 
   assert.ok(!readme.includes('Duel: Soundwave vs Shockwave'), 'Duel heading must be removed');
   assert.ok(!readme.includes('<!-- boss:start -->'), 'Duel marker block must be removed');
 
   const imgTags = [...readme.matchAll(/<img\s+[^>]+>/g)].map((m) => m[0]);
-  assert.equal(imgTags.length, 1 + 7 + config.projects.length + config.links.length);
+  assert.equal(imgTags.length, 1 + 4 + config.projects.length + config.links.length);
   for (const tag of imgTags) {
     assert.match(tag, /alt="[^"]+"/, `img missing alt attribute: ${tag}`);
   }
