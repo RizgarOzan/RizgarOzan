@@ -179,6 +179,24 @@
       "language": "C#",
       "languageColor": "#4D89FF",
       "tags": [".NET 10", "Kubernetes", "OpenTelemetry"]
+    },
+    {
+      "name": "telco-billing-engine",
+      "title": "Telco Billing Engine",
+      "url": "https://github.com/RizgarOzan/telco-billing-engine",
+      "description": "Transactional Outbox + Kafka DLT billing engine: ~400 ACID ops/s at p99 6.2ms, zero duplicate charges.",
+      "language": "Java",
+      "languageColor": "#EEA838",
+      "tags": ["Java 21", "Spring Boot", "Kafka"]
+    },
+    {
+      "name": "wavebench",
+      "title": "WaveBench",
+      "url": "https://github.com/RizgarOzan/wavebench",
+      "description": "2D Maxwell FDTD RF wave simulator in WebGL2 + 2.1 KB WASM running at 159.7 Mcells/s.",
+      "language": "TypeScript",
+      "languageColor": "#2DD4BF",
+      "tags": ["WebGL2", "WASM", "FDTD"]
     }
   ],
   "links": [

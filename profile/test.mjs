@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -43,7 +44,7 @@ function validateWellFormedXml(svg, filename) {
   assert.deepEqual(stack, [], `${filename}: unclosed XML tags: ${stack.join(', ')}`);
 }
 
-test('1. all 40 dark and light SVG cards exist, pass strict XML + attribute checks, and obey GitHub SVG rules', async () => {
+test('1. all dark and light SVG cards exist, pass strict XML + attribute checks, and obey GitHub SVG rules', async () => {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
   const files = (await fs.readdir(CARDS_DIR)).filter((f) => f.endsWith('.svg')).sort();
 
@@ -152,8 +153,11 @@ test('6. README.md preserves Soundwave hero.gif, uses <picture> light/dark switc
   const readme = (await fs.readFile(README_PATH, 'utf8')).replace(/\r\n/g, '\n');
 
   assert.ok(readme.trimStart().startsWith('<p align="center">\n  <img src="assets/hero.gif"'), 'README must open with assets/hero.gif');
-  const heroStat = await fs.stat(path.join(ROOT, config.headerImage.src));
-  assert.ok(heroStat.isFile(), 'assets/hero.gif must exist');
+  assert.equal(config.headerImage.src, 'assets/hero.gif');
+  const hero = await fs.readFile(path.join(ROOT, config.headerImage.src));
+  assert.equal(createHash('sha256').update(hero).digest('hex'),
+    'af63be2c35fa838eb8de625fbf2a4cbdf826eb4a78f4c56c0b98c6314b2274e1',
+    'Keep the original animated Soundwave unless explicitly approved.');
 
   assert.ok(!readme.includes('Duel: Soundwave vs Shockwave'), 'Duel heading must be removed');
   assert.ok(!readme.includes('<!-- boss:start -->'), 'Duel marker block must be removed');
@@ -166,6 +170,19 @@ test('6. README.md preserves Soundwave hero.gif, uses <picture> light/dark switc
 
   const linkedCards = [...readme.matchAll(/<a href="([^"]+)"><picture>/g)].map((m) => m[1]);
   assert.equal(linkedCards.length, config.projects.length + config.links.length);
+
+  for (const name of [
+    'turkish-rag-eval', 'rag-regression-check', 'lockstep-tactics', 'match3-lab',
+    'insider-notification', 'rollback-court', 'tmp-glyph-audit', 'nobet',
+    'telco-billing-engine', 'wavebench'
+  ]) {
+    assert.ok(linkedCards.includes(`https://github.com/RizgarOzan/${name}`), `Missing project: ${name}`);
+  }
+  for (const card of ['stats', 'languages', 'streak']) {
+    for (const mode of ['dark', 'light']) {
+      assert.ok(readme.includes(`profile/cards/${card}-${mode}.svg`), `Missing ${card} (${mode})`);
+    }
+  }
 
   const refs = [...readme.matchAll(/(?:src|srcset)="([^"]+)"/g)].map((m) => m[1]);
   for (const rel of refs) {

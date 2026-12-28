@@ -96,6 +96,19 @@ Start with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), p
 </p>
 
 <p align="center">
+  <a href="https://github.com/RizgarOzan/telco-billing-engine"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-9-light.svg">
+  <img alt="Telco Billing Engine — Transactional Outbox + Kafka DLT billing engine: ~400 ACID ops/s at p99 6.2ms, zero duplicate charges." src="profile/cards/project-9-dark.svg" width="48.8%">
+</picture></a>
+  <a href="https://github.com/RizgarOzan/wavebench"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-10-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-10-light.svg">
+  <img alt="WaveBench — 2D Maxwell FDTD RF wave simulator in WebGL2 + 2.1 KB WASM running at 159.7 Mcells/s." src="profile/cards/project-10-dark.svg" width="48.8%">
+</picture></a>
+</p>
+
+<p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
