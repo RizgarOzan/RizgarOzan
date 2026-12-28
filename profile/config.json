@@ -1,9 +1,9 @@
 {
   "username": "RizgarOzan",
   "headerImage": {
-    "src": "assets/hero-light.svg",
+    "src": "assets/hero.gif",
     "width": 880,
-    "alt": "Rızgar Ozan — Backend, AI & Game Systems · Hacettepe '27"
+    "alt": "Rızgar Ozan — Systems, AI & Game Programmer. G1 Soundwave rendered in animated colored ASCII."
   },
   "theme": {
     "name": "soundwave",

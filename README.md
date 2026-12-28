@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Rızgar Ozan — Backend, AI &amp; Game Systems · Hacettepe &#39;27">
-  </picture>
+  <img src="assets/hero.gif" width="100%" alt="Rızgar Ozan — Systems, AI &amp; Game Programmer. G1 Soundwave rendered in animated colored ASCII.">
 </p>
 
 I build backend services, search evaluation tools and small games. Final-year student at Hacettepe University, graduating in July 2027.
@@ -15,6 +11,27 @@ Start with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), p
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
   <img alt="About Rızgar Ozan — Software Engineer (backend systems, AI search evaluation, game tooling). 155 PRs merged across 42 external OSS repos. Software Intern at Barko Elektronik. B.Sc. CEIT at Hacettepe University (July 2027)." src="profile/cards/about-dark.svg" width="100%">
+</picture>
+</p>
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub Stats: 984 commits, 204 merged PRs, 155 external OSS PRs across 42 repos, 37 public repos" src="profile/cards/stats-dark.svg" width="48.8%">
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="Top programming languages across public repositories" src="profile/cards/languages-dark.svg" width="48.8%">
+</picture>
+</p>
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="Contribution Streak: 1,372 yearly contributions, longest streak 69 days" src="profile/cards/streak-dark.svg" width="100%">
 </picture>
 </p>
 
