@@ -20,7 +20,7 @@ Explore the [Engineering Evidence Lab](https://rizgarozan.github.io/engineering-
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub Stats: 986 commits, 204 merged PRs, 155 external OSS PRs across 42 repos, 37 public repos" src="profile/cards/stats-dark.svg" width="48.8%">
+  <img alt="GitHub Stats: 1,074 commits, 204 merged PRs, 155 external OSS PRs across 42 repos, 38 public repos" src="profile/cards/stats-dark.svg" width="48.8%">
 </picture>
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -33,7 +33,7 @@ Explore the [Engineering Evidence Lab](https://rizgarozan.github.io/engineering-
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution Streak: 1,374 yearly contributions, longest streak 69 days" src="profile/cards/streak-dark.svg" width="100%">
+  <img alt="Contribution Streak: 1,464 yearly contributions, longest streak 69 days" src="profile/cards/streak-dark.svg" width="100%">
 </picture>
 </p>
 
