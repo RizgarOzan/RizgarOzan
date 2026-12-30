@@ -2,8 +2,8 @@ name: Profile cards
 
 on:
   schedule:
-    # Runs automatically every 2-3 days at 06:00 UTC (09:00 TRT) without month-end back-to-back runs
-    - cron: "0 6 1-29/2 * *"
+    # Refreshes once daily at 06:00 UTC (09:00 TRT); commits only changed output
+    - cron: "0 6 * * *"
   workflow_dispatch:
   push:
     branches: [main]

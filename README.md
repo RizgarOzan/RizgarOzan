@@ -6,6 +6,8 @@ I build backend services, search evaluation tools and small games. Final-year st
 
 Start with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), play [Lockstep Tactics](https://rizgarozan.github.io/lockstep-tactics/) in the browser, or read my [merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARizgarOzan+-user%3ARizgarOzan&type=pullrequests).
 
+Explore the [Engineering Evidence Lab](https://rizgarozan.github.io/engineering-evidence-lab/): nine AI-assisted engineering case studies with runnable checks, real report screenshots and documented limitations. [Source and contribution guide](https://github.com/RizgarOzan/engineering-evidence-lab).
+
 <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">

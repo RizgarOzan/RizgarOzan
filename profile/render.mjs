@@ -1033,7 +1033,7 @@ function generateReadme(config, data) {
 
   // Plain text: cards are unreadable on phones and invisible to search
   chunks.push(
-    'I build backend services, search evaluation tools and small games. Final-year student at Hacettepe University, graduating in July 2027.\n\nStart with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), play [Lockstep Tactics](https://rizgarozan.github.io/lockstep-tactics/) in the browser, or read my [merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARizgarOzan+-user%3ARizgarOzan&type=pullrequests).'
+    'I build backend services, search evaluation tools and small games. Final-year student at Hacettepe University, graduating in July 2027.\n\nStart with [turkish-rag-eval](https://github.com/RizgarOzan/turkish-rag-eval), play [Lockstep Tactics](https://rizgarozan.github.io/lockstep-tactics/) in the browser, or read my [merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARizgarOzan+-user%3ARizgarOzan&type=pullrequests).\n\nExplore the [Engineering Evidence Lab](https://rizgarozan.github.io/engineering-evidence-lab/): nine AI-assisted engineering case studies with runnable checks, real report screenshots and documented limitations. [Source and contribution guide](https://github.com/RizgarOzan/engineering-evidence-lab).'
   );
 
   // 1. About
