@@ -375,7 +375,7 @@ async function renderStackCard(config, mode) {
   const palette = config.theme[mode];
   const width = 1280;
   const cols = 8;
-  const items = config.stack.slice(0, 24);
+  const items = config.stack;
   const rows = Math.ceil(items.length / cols);
   const padX = 36;
   const gap = 16;
@@ -1072,6 +1072,10 @@ function generateReadme(config, data) {
   // 2. Stack
   chunks.push(
     `<p align="center">\n  ${pictureBlock('stack', '100%', `Stack: ${config.stack.map((s) => s.name).join(', ')}`)}\n</p>`
+  );
+
+  chunks.push(
+    '<p align="center"><a href="https://github.com/RizgarOzan/copilot-studio-helpdesk-eval">Microsoft Copilot Studio</a>: Cedar IT Desk agent built in Copilot Studio, 20/20 on a 20-question evaluation.</p>'
   );
 
   // 6. Links row (5 buttons at 18.5% width so all 5 stay on one row even on 360px mobile)

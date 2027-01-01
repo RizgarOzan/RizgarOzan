@@ -114,9 +114,11 @@ Explore the [Engineering Evidence Lab](https://rizgarozan.github.io/engineering-
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-  <img alt="Stack: Python, C#, .NET 10, C++20, Java 21, Go, TypeScript, JavaScript, FastAPI, Spring Boot, React, Node.js, Kafka, PostgreSQL, Redis, Docker, Kubernetes, Azure, OpenTelemetry, Prometheus, GitHub Actions, WebAssembly, Unity 6, Git" src="profile/cards/stack-dark.svg" width="100%">
+  <img alt="Stack: Python, C#, .NET 10, C++20, Java 21, Go, TypeScript, JavaScript, FastAPI, Spring Boot, React, Node.js, Kafka, PostgreSQL, Redis, Docker, Kubernetes, Azure, OpenTelemetry, Prometheus, GitHub Actions, WebAssembly, Unity 6, Git, Copilot Studio" src="profile/cards/stack-dark.svg" width="100%">
 </picture>
 </p>
+
+<p align="center"><a href="https://github.com/RizgarOzan/copilot-studio-helpdesk-eval">Microsoft Copilot Studio</a>: Cedar IT Desk agent built in Copilot Studio, 20/20 on a 20-question evaluation.</p>
 
 <p align="center">
   <a href="https://rizgarozan.github.io"><picture>

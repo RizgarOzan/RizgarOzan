@@ -137,12 +137,12 @@ test('4. Stats and Streak cards render real non-zero metrics and 69+ day streak 
   }
 });
 
-test('5. Stack card includes all 24 core skills across CV, portfolio, and flagship repositories', async () => {
+test('5. Stack card includes all 25 core skills across CV, portfolio, and flagship repositories', async () => {
   const stackSvg = await fs.readFile(path.join(CARDS_DIR, 'stack-dark.svg'), 'utf8');
   for (const skill of [
     'Python', 'C#', '.NET 10', 'C++20', 'Java 21', 'Go', 'TypeScript', 'JavaScript',
     'FastAPI', 'Spring Boot', 'React', 'Node.js', 'Kafka', 'PostgreSQL', 'Redis', 'Docker',
-    'Kubernetes', 'Azure', 'OpenTelemetry', 'Prometheus', 'GitHub Actions', 'WebAssembly', 'Unity 6', 'Git'
+    'Kubernetes', 'Azure', 'OpenTelemetry', 'Prometheus', 'GitHub Actions', 'WebAssembly', 'Unity 6', 'Git', 'Copilot Studio'
   ]) {
     assert.ok(stackSvg.includes(`>${skill}</text>`), `stack-dark.svg missing skill: ${skill}`);
   }

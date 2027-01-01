@@ -105,7 +105,8 @@
     { "name": "GitHub Actions", "slug": "githubactions" },
     { "name": "WebAssembly", "slug": "webassembly" },
     { "name": "Unity 6", "slug": "unity" },
-    { "name": "Git", "slug": "git" }
+    { "name": "Git", "slug": "git" },
+    { "name": "Copilot Studio" }
   ],
   "projects": [
     {
